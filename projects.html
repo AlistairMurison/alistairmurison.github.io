@@ -33,8 +33,14 @@
                 <p class="eyebrow">Portfolio</p>
                 <h1>Projects</h1>
                 <p>
-                    A selection of academic, professional and
+                    A selection of my academic and professional
                     engineering projects.
+                </p>
+                <p>
+                    To avoid an overload of information, not every 
+                    project or report is included. If you have seen
+                     a project on my CV that you'd like to hear more
+                     about, please email me at alistair.murison03@gmail.com
                 </p>
             </div>
 
@@ -53,9 +59,12 @@
                             for Subsea Applications
                         </h2>
                         <p class="project-short-description">
-                            Engineering design of an actuated sensor
-                            alignment system for a gravity-moored
-                            subsea sensor platform.
+                            Final year master's thesis: Engineering design of an 
+                            actuated sensor alignment system for a gravity-moored
+                            subsea sensor platform, intended to position an acoustic
+                            doppler current profiler (ADCP) to measure water velocities
+                            and triangulate with other sensors, thus creating a velocity
+                            map of the tidal channel, the Fall of Warness, Orkney.
                         </p>
                     </div>
                     <span class="expand-icon">+</span>
@@ -70,7 +79,15 @@
                         gravity-moored subsea platform. The system is
                         intended to compensate for sensor misalignment
                         caused by tidal forces and maintain the required
-                        sensor orientation at depths of up to 100 m.
+                        sensor orientation at depths of up to 100 m. A housing
+                        for a rotational actuator had to be designed for the 
+                        harsh environment balancing cost, performance and 
+                        reliability, incorporating robust sealing measures. 
+                        But first the correct actuator had to be selected based 
+                        on the expected forcing, derived from a CFD model in 
+                        which I inputted my derived analytical model for the 
+                        tidal flow, comprising of current, wave orbital velocities
+                        and turbulence.
                     </p>
                     <h3>Project objectives</h3>
                     <ul>
@@ -97,19 +114,46 @@
 
                     <h3>Technical focus</h3>
                     <p>
-                        The project combines mechanical design,
-                        actuator selection, structural analysis and
-                        subsea engineering considerations. Particular
-                        attention is being given to the effects of
-                        hydrostatic pressure, tidal loading and
-                        actuator requirements.
+                        The project combines wave characterisation, 
+                        flow modelling, computational fluid dynamics, 
+                        numerical modelling verification and validation, 
+                        actuator selection, mechanicl design, CAD modelling,
+                        structural analysis using FEA, engineering drawings
+                        and tolerance specification.
                     </p>
+                    <h3>Project outputs</h3>
+                    <ul>
+                        <li>
+                            A simplified analytical flow model for the Fall of Warness.
+                        </li>
+                        <li>
+                            A grid-independent CFD study of flow around the frame and 
+                            payload, which may be utilised for future design iterations 
+                            and alternative flow conditions.
+                        </li>
+                        <li>
+                            A suitable actuator selected based on loading conditions.
+                        </li>
+                        <li>
+                            A detailed housing concept that is cost-effective, manufacturable 
+                            and robust. Detailed drawings produced with required tolerances.
+                        </li>
+                        <li>
+                            A detailed bill of materials with costs, exluding labout costs.
+                        </li>
+                    </ul>
                     
                     <!-- PDF -->
                     <h3>Project documentation</h3>
                     <p>
                         My thesis submission can be viewed below along with my presentaion
                         slides.
+                    </p>
+                    <p>
+                        The thesis sturucture was written according to a marking rubric, which 
+                        gave marks for project planning, methodology of research, understanding 
+                        and critique of project findings, and presentation. I recieved a mark of 
+                        75%, and a mark of 66% in my project presentation.
                     </p>
                     <div class="pdf-viewer">
                         <iframe
@@ -156,7 +200,7 @@
                         <h2>
                             Computational Fluid Dynamics Projects
                         </h2>
-                        <p class="project-short-description">
+                        <p class="project-short-description">            
                             CFD studies investigating internal pipe flow,
                             high-speed train aerodynamics and fluid forces
                             using STAR-CCM+. Completed as assessment in university
@@ -169,6 +213,14 @@
                 <div class="project-details">
 
         <!-- ORIFICE PLATE PROJECT -->
+
+                <p>
+                    Two assignments completed as part of the Comptational Fluid Dyanmics 5 course 
+                    in my final year of university, a course with lectures and weekly labs covering
+                    physics models, meshing techniques, validation and verification methods, and 
+                    how to tackle complex problems such as supersonic flow, compressible flow and 
+                    multiphase flow.
+                </p>
 
         <h3>1. CFD Simulation of Flow Through an Orifice Plate</h3>
         <p>
@@ -210,6 +262,13 @@
 
         <h4>Project report</h4>
 
+        <p>
+            I recieved a mark of 67.5% for the report, which had a strict limit of 
+            5 pages. I noted in my results that there was a discrepancy between my 
+            results and theory. In this first assignment I failed to include a grid 
+            convergence study.
+        </p>
+
         <div class="pdf-viewer">
             <iframe
                 src="pdfs/CFD_Orifice_Plate_Flow.pdf"
@@ -236,12 +295,16 @@
             considered in the study. Using STAR-CCM+, modelled the
             interaction between the train and tunnel to assess
             pressure changes, aerodynamic forces and the flow
-            structures generated around the train.
+            structures generated around the train. To simulate a moving 
+            train avoiding a moving mesh and large domain, a wall velocity 
+            was applying to all surfaces except the train body.
         </p>
         <p>
             Developed a three-dimensional model of a four-carriage
             train within the tunnel, using a simplified geometry to
-            balance physical detail and computational cost.
+            balance physical detail and computational cost. Work was 
+            undertaken to close the non-waterlight model in Blender 
+            and simplify geometery in SOLIDWORKS.
             Applied a compressible ideal-gas model and SST k-ω
             turbulence modelling, with local mesh refinement around
             the train nose, tail and carriage gaps. Conducted a
@@ -271,6 +334,8 @@
         </ul>
 
         <h4>Project report</h4>
+
+        This assignment recieved a mark of 68%. The report was limited to 7 pages.
 
         <div class="pdf-viewer">
             <iframe
@@ -304,9 +369,12 @@
                         <h2>Advanced Composite Materials: Testing and Design</h2>
             
                         <p class="project-short-description">
-                            Experimental characterisation of carbon fibre composites
-                            and finite element analysis of composite laminate design
-                            using Abaqus and eLamX2.
+                            Final year university course, with hands-on experience with manual layup of 
+                            carbon fibre-epoxy prepreg laminate and curing, followed by experimental 
+                            characterisation through testing, and seperate finite element analysis of 
+                            composite laminate design using Abaqus and eLamX2. Course submissions were 
+                            a lab report and design review. Course grade of 81%, one of two on the course 
+                            to recieve a mark of at least 80%.
                         </p>
             
                     </div>
@@ -324,7 +392,7 @@
             
                     <p>
                         Manufactured and experimentally characterised carbon
-                        fibre–epoxy composite laminates using T700G carbon fibres
+                        fibre-epoxy composite laminates using T700G carbon fibres
                         and VTC401 epoxy prepreg. Conducted tensile, compression
                         and flexural testing on unidirectional and multidirectional
                         laminates to investigate the influence of fibre orientation
@@ -361,6 +429,13 @@
                     </ul>
             
                     <h4>Laboratory report</h4>
+
+                    <p>
+                    This report followed a marking rubric that specified the sections to be 
+                    including in the report. This report was my first importing data from Excel 
+                    to Overleaf LaTeX and producing graphs within LaTeX. This report recieved a 
+                    mark of 79%.
+                    </p>
             
                     <div class="pdf-viewer">
                         <iframe
@@ -392,13 +467,13 @@
                     <p>
                         Conducted finite element analysis in Abaqus on a
                         16-ply composite plate containing a hole, subjected
-                        to tensile and shear-bearing loads. Used the Tsai–Wu
+                        to tensile and shear-bearing loads. Used the Tsai-Wu
                         failure criterion to evaluate critical plies, estimate
                         safety factors and identify stress concentrations around
                         the hole.
                     </p>        
                     <p>
-                        Evaluated five alternative stacking sequences to improve
+                        Evaluated five alternative layup sequences to improve
                         performance under both loading conditions. The selected
                         layup increased the predicted safety factor from 4.43
                         to 6.84 in tension and from 3.81 to 5.51 in shear.
@@ -420,12 +495,18 @@
                         <li>Ply-level stress and strain analysis</li>
                         <li>eLamX2 analytical calculations and validation</li>
                         <li>Abaqus finite element analysis</li>
-                        <li>Tsai–Wu failure criterion and safety-factor assessment</li>
-                        <li>Stacking-sequence optimisation under tension and shear</li>
+                        <li>Tsai-Wu failure criterion and safety-factor assessment</li>
+                        <li>Layup sequence optimisation under tension and shear</li>
                         <li>Evaluation of FEA assumptions and modelling limitations</li>
                     </ul>
             
                     <h4>Design review report</h4>
+
+                    <p>
+                    This report followed a marking rubric that specified the sections to be 
+                    including in the report. Software eLamX2 and Abaqus were used. The report 
+                    recieved a mark of 83%.
+                    </p>
             
                     <div class="pdf-viewer">
                         <iframe
@@ -455,11 +536,11 @@
                             Railway Engineering
                         </p>
                         <h2>
-                            Railway Overhead Line Equipment
+                            Railway Overhead Line Equipment (OLE)
                         </h2>
                         <p class="project-short-description">
                             Engineering experience in railway
-                            electrification during an industrial
+                            electrification during a 7-month industrial
                             placement with Furrer+Frey GB.
                         </p>
                     </div>
@@ -473,6 +554,11 @@
                         industrial placement with Furrer+Frey GB,
                         working on overhead line equipment for
                         railway electrification.
+                    </p>
+                    <p>
+                        Projects consisted of multiple component and systems tests, producing test plans, risk assessments and test reports. 
+                        I also conducted an engineering investigation including a site visit, and installed anchor bolts in the onsite 
+                        warehouse after a previous failed installation.
                     </p>
 
                     <h3>Experience</h3>
@@ -488,7 +574,11 @@
                         of the warehouse anchor bolts that I replaced, as they are
                         the property of Furrer+Frey GB. I can however summarise the 
                         projects that I worked on, as well as share my end of placement 
-                        poster and site visit presentation (made for my academic supervisor)
+                        poster.
+                    </p>
+                    <p>
+                        I am currently investigating whether I can share my site visit presentation, produced for my academic supervisor, due 
+                        to it's technical details contained within. The document summarises my work best.
                     </p>
 
                     <h3>Projects</h3>
@@ -525,6 +615,7 @@
                         </a>
                     </div>
 
+                    <!--
                     <h4>Furrer+Frey GB Placement Site Visit Presentation</h4>
             
                     <div class="pdf-viewer">
@@ -541,6 +632,7 @@
                             Open presentation slides in a new tab →
                         </a>
                     </div>
+                    -->
                     
                 </div>
             </details>
